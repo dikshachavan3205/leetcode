@@ -97,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/dikshachavan3205/leetcode/tree/master/0050-powx-n) |
 | [0486-predict-the-winner](https://github.com/dikshachavan3205/leetcode/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/dikshachavan3205/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0877-stone-game](https://github.com/dikshachavan3205/leetcode/tree/master/0877-stone-game) |
@@ -291,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/dikshachavan3205/leetcode/tree/master/0050-powx-n) |
 | [0486-predict-the-winner](https://github.com/dikshachavan3205/leetcode/tree/master/0486-predict-the-winner) |
 | [3483-unique-3-digit-even-numbers](https://github.com/dikshachavan3205/leetcode/tree/master/3483-unique-3-digit-even-numbers) |
 ## Game Theory
