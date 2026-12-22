@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/dikshachavan3205/leetcode/tree/master/0011-container-with-most-water) |
 | [0016-3sum-closest](https://github.com/dikshachavan3205/leetcode/tree/master/0016-3sum-closest) |
 | [0053-maximum-subarray](https://github.com/dikshachavan3205/leetcode/tree/master/0053-maximum-subarray) |
+| [0088-merge-sorted-array](https://github.com/dikshachavan3205/leetcode/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/dikshachavan3205/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/dikshachavan3205/leetcode/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/dikshachavan3205/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/dikshachavan3205/leetcode/tree/master/0016-3sum-closest) |
+| [0088-merge-sorted-array](https://github.com/dikshachavan3205/leetcode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/dikshachavan3205/leetcode/tree/master/0169-majority-element) |
 | [0628-maximum-product-of-three-numbers](https://github.com/dikshachavan3205/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0977-squares-of-a-sorted-array](https://github.com/dikshachavan3205/leetcode/tree/master/0977-squares-of-a-sorted-array) |
@@ -139,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/dikshachavan3205/leetcode/tree/master/0011-container-with-most-water) |
 | [0016-3sum-closest](https://github.com/dikshachavan3205/leetcode/tree/master/0016-3sum-closest) |
+| [0088-merge-sorted-array](https://github.com/dikshachavan3205/leetcode/tree/master/0088-merge-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/dikshachavan3205/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0977-squares-of-a-sorted-array](https://github.com/dikshachavan3205/leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/dikshachavan3205/leetcode/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
